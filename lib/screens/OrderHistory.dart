@@ -166,11 +166,11 @@ class _OrderHistoryScreenState extends State<OrderHistoryScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
+                    Text(
                             'Pedido #${order.id}',
-                            style: const TextStyle(
+                      style: const TextStyle(
                               fontSize: 20,
-                              fontWeight: FontWeight.bold,
+                        fontWeight: FontWeight.bold,
                               color: Colors.black87,
                             ),
                           ),
@@ -179,7 +179,7 @@ class _OrderHistoryScreenState extends State<OrderHistoryScreen> {
                             padding: const EdgeInsets.symmetric(
                               horizontal: 12,
                               vertical: 6,
-                            ),
+                      ),
                             decoration: BoxDecoration(
                               color: statusColor(order.status).withOpacity(0.1),
                               borderRadius: BorderRadius.circular(20),
@@ -432,7 +432,7 @@ class _OrderHistoryScreenState extends State<OrderHistoryScreen> {
                       Text(
                         formatCurrency(order.total),
                         style: const TextStyle(
-                          color: Colors.green,
+                          color: Color(0xFF10B981),
                           fontWeight: FontWeight.bold,
                         ),
                       ),

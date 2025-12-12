@@ -7,7 +7,7 @@ version: 1.0.0+1
 
 environment:
   sdk: ">=2.17.0 <3.0.0"
-
+ 
 dependencies:
   flutter:
     sdk: flutter
@@ -19,6 +19,7 @@ dependencies:
   
   # Iconos
   cupertino_icons: ^1.0.2
+  flutter_launcher_icons: ^0.14.4
 
 dev_dependencies:
   flutter_test:
@@ -27,3 +28,13 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  
+  # Assets
+  assets:
+    - assets/images/
+
+# 👇 Configuración del launcher icon (fuera de dev_dependencies)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/images/logo.jpeg

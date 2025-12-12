@@ -96,27 +96,27 @@ class SalesManagement extends StatelessWidget {
             onTap: () => _showSaleDetail(context, sale),
             borderRadius: BorderRadius.circular(16),
             child: Container(
-              margin: const EdgeInsets.only(bottom: 12),
-              padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(16),
+            margin: const EdgeInsets.only(bottom: 12),
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(16),
                 border: Border.all(
                   color: Colors.grey.shade200,
                   width: 1,
                 ),
-              ),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          'Venta #${sale.id}',
-                          style: const TextStyle(
-                            fontSize: 15,
-                            fontWeight: FontWeight.w600,
+            ),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            'Venta #${sale.id}',
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w600,
                             color: Colors.black87,
                           ),
                         ),
@@ -138,26 +138,26 @@ class SalesManagement extends StatelessWidget {
                           ),
                         ),
                       ],
-                    ),
-                  ),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
+                            ),
+                          ),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
                       horizontal: 12,
                       vertical: 6,
                     ),
-                    decoration: BoxDecoration(
-                      color: statusBackground(sale.status),
-                      borderRadius: BorderRadius.circular(20),
+                            decoration: BoxDecoration(
+                              color: statusBackground(sale.status),
+                              borderRadius: BorderRadius.circular(20),
                       border: Border.all(
                         color: statusText(sale.status).withOpacity(0.3),
                         width: 1,
                       ),
-                    ),
-                    child: Text(
-                      sale.status,
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: statusText(sale.status),
+                            ),
+                            child: Text(
+                              sale.status,
+                              style: TextStyle(
+                                fontSize: 12,
+                                color: statusText(sale.status),
                         fontWeight: FontWeight.w600,
                       ),
                     ),
@@ -258,9 +258,9 @@ class SalesManagement extends StatelessWidget {
                               color: Colors.black87,
                             ),
                           ),
-                          Text(
+                      Text(
                             '\$${sale.total.toStringAsFixed(2)}',
-                            style: const TextStyle(
+                        style: const TextStyle(
                               fontSize: 18,
                               fontWeight: FontWeight.bold,
                               color: Color(0xFF10B981),
@@ -278,8 +278,8 @@ class SalesManagement extends StatelessWidget {
                 decoration: BoxDecoration(
                   border: Border(
                     top: BorderSide(color: Colors.grey.shade200),
-                  ),
-                ),
+                        ),
+                      ),
                 child: SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(
@@ -295,16 +295,16 @@ class SalesManagement extends StatelessWidget {
                     ),
                     child: const Text(
                       'Cerrar',
-                      style: TextStyle(
+                        style: TextStyle(
                         color: Colors.white,
-                        fontWeight: FontWeight.w600,
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
-                    ),
+                  ),
                   ),
                 ),
-              ),
-            ],
-          ),
+              ],
+            ),
         ),
       ),
     );

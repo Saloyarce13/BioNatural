@@ -36,8 +36,8 @@ class AdminDashboardScreen extends StatelessWidget {
         'title': 'Ventas',
         'description': 'Estadísticas de ventas',
         'route': '/sales',
-        'color': Colors.green.shade100,
-        'iconColor': Colors.green.shade600,
+        'color': const Color(0xFF10B981).withOpacity(0.1),
+        'iconColor': const Color(0xFF10B981),
       },
     ];
 

@@ -93,30 +93,30 @@ class _RolesManagementState extends State<RolesManagement> {
             onTap: () => _showRoleDetail(context, role),
             borderRadius: BorderRadius.circular(16),
             child: Container(
-              margin: const EdgeInsets.only(bottom: 16),
-              padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(16),
+            margin: const EdgeInsets.only(bottom: 16),
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(16),
                 border: Border.all(
                   color: Colors.grey.shade200,
                   width: 1,
                 ),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
                   Row(
                     children: [
                       Expanded(
                         child: Text(
-                          role.name,
-                          style: const TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w600,
+                  role.name,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w600,
                             color: Colors.black87,
-                          ),
-                        ),
+                  ),
+                ),
                       ),
                       Icon(
                         Icons.chevron_right,
@@ -257,9 +257,9 @@ class _RolesManagementState extends State<RolesManagement> {
                         ),
                       ),
                       const SizedBox(height: 16),
-                      ...role.permissions.entries.map((entry) {
-                        final key = entry.key;
-                        final value = entry.value;
+                ...role.permissions.entries.map((entry) {
+                  final key = entry.key;
+                  final value = entry.value;
                         return Container(
                           margin: const EdgeInsets.only(bottom: 12),
                           padding: const EdgeInsets.all(12),
@@ -267,44 +267,44 @@ class _RolesManagementState extends State<RolesManagement> {
                             color: Colors.grey.shade50,
                             borderRadius: BorderRadius.circular(12),
                           ),
-                          child: Row(
-                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                            children: [
-                              Text(
-                                _capitalize(key),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text(
+                          _capitalize(key),
                                 style: const TextStyle(
                                   fontSize: 14,
                                   color: Colors.black87,
                                 ),
-                              ),
-                              Row(
-                                children: [
-                                  Text(
-                                    value ? 'Activo' : 'Inactivo',
-                                    style: TextStyle(
-                                      fontSize: 13,
+                        ),
+                        Row(
+                          children: [
+                            Text(
+                              value ? 'Activo' : 'Inactivo',
+                              style: TextStyle(
+                                fontSize: 13,
                                       color: value
                                           ? const Color(0xFF10B981)
                                           : Colors.grey.shade600,
                                       fontWeight: FontWeight.w500,
-                                    ),
-                                  ),
-                                  const SizedBox(width: 8),
+                              ),
+                            ),
+                            const SizedBox(width: 8),
                                   Icon(
                                     value ? Icons.check_circle : Icons.cancel,
                                     size: 18,
                                     color: value
                                         ? const Color(0xFF10B981)
                                         : Colors.grey.shade600,
-                                  ),
-                                ],
-                              ),
-                            ],
-                          ),
-                        );
-                      }).toList(),
-                    ],
-                  ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  );
+                }).toList(),
+              ],
+            ),
                 ),
               ),
               // Botón cerrar en el footer

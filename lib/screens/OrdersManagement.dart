@@ -183,9 +183,9 @@ class _OrdersManagementScreenState extends State<OrdersManagementScreen> {
               child: Row(
                 children: [
                   Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
                         Text(
                           'Pedido #${o.id}',
                           style: const TextStyle(
@@ -226,7 +226,7 @@ class _OrdersManagementScreenState extends State<OrdersManagementScreen> {
                         color: statusColor(o.status).withOpacity(0.3),
                         width: 1,
                       ),
-                    ),
+                  ),
                     child: Text(
                       o.status,
                       style: TextStyle(
@@ -300,7 +300,7 @@ class _OrderDetailDialog extends StatelessWidget {
                             color: Colors.black87,
                           ),
                         ),
-                        const SizedBox(height: 8),
+            const SizedBox(height: 8),
                         Container(
                           padding: const EdgeInsets.symmetric(
                             horizontal: 12,
@@ -321,7 +321,7 @@ class _OrderDetailDialog extends StatelessWidget {
                               fontWeight: FontWeight.w600,
                               color: statusColor(order.status),
                             ),
-                          ),
+            ),
                         ),
                       ],
                     ),
@@ -340,15 +340,15 @@ class _OrderDetailDialog extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    _info('Cliente', order.customerName),
+            _info('Cliente', order.customerName),
                     const SizedBox(height: 12),
-                    _info('Email', order.customerEmail),
+            _info('Email', order.customerEmail),
                     const SizedBox(height: 12),
-                    _info('Dirección', order.shippingAddress),
+            _info('Dirección', order.shippingAddress),
                     const SizedBox(height: 12),
-                    _info('Pago', order.paymentMethod),
+            _info('Pago', order.paymentMethod),
                     const SizedBox(height: 20),
-                    const Divider(),
+            const Divider(),
                     const SizedBox(height: 16),
                     const Text(
                       'Productos',
@@ -359,7 +359,7 @@ class _OrderDetailDialog extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 12),
-                    ...order.items.map(
+            ...order.items.map(
                       (it) => Container(
                         margin: const EdgeInsets.only(bottom: 12),
                         padding: const EdgeInsets.all(12),
@@ -393,22 +393,22 @@ class _OrderDetailDialog extends StatelessWidget {
                               ),
                             ),
                             Text(
-                              money(it.price),
+                  money(it.price),
                               style: const TextStyle(
                                 fontWeight: FontWeight.w600,
                                 color: Colors.black87,
                               ),
                             ),
                           ],
-                        ),
-                      ),
-                    ),
+                ),
+              ),
+            ),
                     const SizedBox(height: 20),
-                    const Divider(),
+            const Divider(),
                     const SizedBox(height: 16),
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
                         const Text(
                           'Total',
                           style: TextStyle(
@@ -417,9 +417,9 @@ class _OrderDetailDialog extends StatelessWidget {
                             color: Colors.black87,
                           ),
                         ),
-                        Text(
-                          money(order.total),
-                          style: const TextStyle(
+                Text(
+                  money(order.total),
+                  style: const TextStyle(
                             fontSize: 18,
                             fontWeight: FontWeight.bold,
                             color: Color(0xFF10B981),
@@ -431,14 +431,14 @@ class _OrderDetailDialog extends StatelessWidget {
                 ),
               ),
             ),
-            // Botón cerrar en el footer
-            Container(
-              padding: const EdgeInsets.all(20),
-              decoration: BoxDecoration(
-                border: Border(
-                  top: BorderSide(color: Colors.grey.shade200),
+              // Botón cerrar en el footer
+              Container(
+                padding: const EdgeInsets.all(20),
+                decoration: BoxDecoration(
+                  border: Border(
+                    top: BorderSide(color: Colors.grey.shade200),
+                  ),
                 ),
-              ),
                 child: SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(
@@ -461,7 +461,7 @@ class _OrderDetailDialog extends StatelessWidget {
                     ),
                   ),
                 ),
-            ),
+              ),
           ],
         ),
       ),
@@ -470,8 +470,8 @@ class _OrderDetailDialog extends StatelessWidget {
 
   Widget _info(String label, String value) {
     return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
         SizedBox(
           width: 100,
           child: Text(
@@ -492,7 +492,7 @@ class _OrderDetailDialog extends StatelessWidget {
             ),
           ),
         ),
-      ],
+        ],
     );
   }
 }

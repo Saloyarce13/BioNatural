@@ -115,80 +115,80 @@ class UsersManagementScreen extends StatelessWidget {
             onTap: () => _showUserDetail(context, user),
             borderRadius: BorderRadius.circular(16),
             child: Container(
-              margin: const EdgeInsets.only(bottom: 12),
-              padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(16),
+            margin: const EdgeInsets.only(bottom: 12),
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(16),
                 border: Border.all(
                   color: Colors.grey.shade200,
                   width: 1,
                 ),
-              ),
-              child: Row(
-                children: [
-                  // AVATAR
-                  CircleAvatar(
-                    radius: 24,
-                    backgroundColor: const Color(0xFFD1FAE5),
-                    child: Text(
-                      getInitials(user.name),
-                      style: const TextStyle(
-                        color: Color(0xFF047857),
-                        fontWeight: FontWeight.bold,
-                      ),
+            ),
+            child: Row(
+              children: [
+                // AVATAR
+                CircleAvatar(
+                  radius: 24,
+                  backgroundColor: const Color(0xFFD1FAE5),
+                  child: Text(
+                    getInitials(user.name),
+                    style: const TextStyle(
+                      color: Color(0xFF047857),
+                      fontWeight: FontWeight.bold,
                     ),
                   ),
+                ),
 
-                  const SizedBox(width: 12),
+                const SizedBox(width: 12),
 
-                  // INFO
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          user.name,
-                          style: const TextStyle(
-                            fontWeight: FontWeight.w600,
+                // INFO
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        user.name,
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w600,
                             color: Colors.black87,
-                          ),
                         ),
-                        const SizedBox(height: 2),
-                        Text(
-                          user.email,
-                          style: TextStyle(
-                            color: Colors.grey.shade600,
-                            fontSize: 13,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-
-                  // ROLE
-                  Container(
-                    padding:
-                        const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-                    decoration: BoxDecoration(
-                      color: roleBg(user.role),
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                    child: Text(
-                      user.role,
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: roleText(user.role),
-                        fontWeight: FontWeight.w500,
                       ),
+                      const SizedBox(height: 2),
+                      Text(
+                        user.email,
+                        style: TextStyle(
+                          color: Colors.grey.shade600,
+                          fontSize: 13,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+
+                // ROLE
+                Container(
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                  decoration: BoxDecoration(
+                    color: roleBg(user.role),
+                    borderRadius: BorderRadius.circular(20),
+                  ),
+                  child: Text(
+                    user.role,
+                    style: TextStyle(
+                      fontSize: 12,
+                      color: roleText(user.role),
+                      fontWeight: FontWeight.w500,
                     ),
                   ),
+                ),
                   const SizedBox(width: 12),
                   Icon(
                     Icons.chevron_right,
                     color: Colors.grey.shade400,
                   ),
-                ],
+              ],
               ),
             ),
           );
